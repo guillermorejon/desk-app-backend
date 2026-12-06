@@ -117,7 +117,7 @@ class ConfirmReservationUseCaseTest {
 		ReservationId reservationId = ReservationId.generate();
 
 		Reservation reservation = Reservation.restore(reservationId, new ReservationDate(LocalDate.now().plusDays(1)),
-				ownerId, DeskId.generate(), ReservationStatus.PENDING, LocalDateTime.now().minusHours(2), creatorId);
+				ownerId, DeskId.generate(), ReservationStatus.PENDING, LocalDateTime.now().minusHours(4), creatorId);
 
 		when(currentUserProvider.getCurrentUserId()).thenReturn(ownerId);
 

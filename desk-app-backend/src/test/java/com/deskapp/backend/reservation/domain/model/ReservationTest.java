@@ -40,7 +40,7 @@ class ReservationTest {
 
 		Reservation reservation = Reservation.restore(ReservationId.generate(),
 				new ReservationDate(LocalDate.now().plusDays(1)), ownerId, DeskId.generate(), ReservationStatus.PENDING,
-				LocalDateTime.now().minusHours(2), creatorId);
+				LocalDateTime.now().minusHours(4), creatorId);
 
 		BusinessException exception = assertThrows(BusinessException.class, () -> reservation.confirm(ownerId));
 
