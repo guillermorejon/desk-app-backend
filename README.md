@@ -4,6 +4,16 @@ API REST para la reserva de puestos de trabajo en oficina (*hot desking*). Permi
 
 El frontend está en el repositorio [desk-app-frontend](https://github.com/guillermorejon/desk-app-frontend).
 
+## Contexto
+
+Proyecto desarrollado durante mis prácticas formativas. Este repositorio recoge su estado final y se mantiene cerrado como muestra de ese trabajo.
+
+Para publicarlo solo se han hecho estos cambios, sin añadir funcionalidad:
+
+- Renombrado del proyecto y del paquete Java a "Desk App".
+- Retirada de la configuración con credenciales y de las fotos de perfil de usuarios.
+- Corrección de los tests: ubicación de la configuración de test y ajuste de los tests de caducidad de reservas al plazo de 3 horas que aplica el código.
+
 ## Funcionalidades
 
 - **Oficinas y puestos**: alta, edición y borrado de oficinas y puestos (panel de administración).
